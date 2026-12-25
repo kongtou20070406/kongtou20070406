@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-labelledby="stats-title stats-desc">
+  <title id="stats-title">GitHub Activity and Language Overview for kongtou20070406</title>
+  <desc id="stats-desc">Public original repository counts, star total, language shares excluding forks, and 16-week contribution activity.</desc>
+  <defs>
+    <clipPath id="lang-bar-clip-light">
+      <rect x="372.0" y="60.0" width="372.0" height="10.0" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="248" rx="12" fill="#FAFBFC"/>
+  <rect x="0.5" y="0.5" width="1199" height="247" rx="12" fill="none" stroke="#D8DEE4" stroke-width="1"/>
+
+  <!-- Column dividers -->
+  <line x1="344" y1="24" x2="344" y2="224" stroke="#E5E9EF" stroke-width="1"/>
+  <line x1="772" y1="24" x2="772" y2="224" stroke="#E5E9EF" stroke-width="1"/>
+
+  <!-- Left column: Snapshot -->
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#57606A" letter-spacing="1.4">PUBLIC SNAPSHOT</text>
+
+  <text x="28" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F2328" letter-spacing="-0.6">92</text>
+  <text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Original Stars</text>
+
+  <text x="184" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F2328" letter-spacing="-0.6">7</text>
+  <text x="184" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Original Repos</text>
+
+  <text x="28" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F2328" letter-spacing="-0.6">1,217</text>
+  <text x="28" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Contributions (1y)</text>
+
+  <text x="184" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F2328" letter-spacing="-0.6">618</text>
+  <text x="184" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Commits (1y)</text>
+
+  <text x="28" y="222" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">Public repositories, forks excluded</text>
+
+  <!-- Middle column: Languages -->
+  <text x="372" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#57606A" letter-spacing="1.4">LANGUAGES</text>
+  <text x="744" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">By code volume</text>
+
+  <rect x="372.0" y="60.0" width="372.0" height="10.0" rx="5" fill="#EAECEF"/>
+  <g clip-path="url(#lang-bar-clip-light)">
+      <rect x="372.00" y="60.0" width="254.97" height="10.0" fill="#2F6FA3"/>
+      <rect x="626.97" y="60.0" width="59.94" height="10.0" fill="#C44569"/>
+      <rect x="686.91" y="60.0" width="23.25" height="10.0" fill="#B56A40"/>
+      <rect x="710.16" y="60.0" width="12.78" height="10.0" fill="#4F46E5"/>
+      <rect x="722.93" y="60.0" width="7.97" height="10.0" fill="#2E8B63"/>
+      <rect x="730.91" y="60.0" width="13.09" height="10.0" fill="#8C959F"/>
+  </g>
+
+  <g id="lang-legend">
+    <circle cx="376" cy="100" r="4" fill="#2F6FA3"/>
+    <text x="388" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1F2328">Python</text>
+    <text x="542" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">68.5%</text>
+    <circle cx="572" cy="100" r="4" fill="#C44569"/>
+    <text x="584" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1F2328">C++</text>
+    <text x="744" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">16.1%</text>
+    <circle cx="376" cy="136" r="4" fill="#B56A40"/>
+    <text x="388" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1F2328">Rust</text>
+    <text x="542" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">6.2%</text>
+    <circle cx="572" cy="136" r="4" fill="#4F46E5"/>
+    <text x="584" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1F2328">TypeScript</text>
+    <text x="744" y="140" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">3.4%</text>
+    <circle cx="376" cy="172" r="4" fill="#2E8B63"/>
+    <text x="388" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1F2328">Vue</text>
+    <text x="542" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">2.1%</text>
+    <circle cx="572" cy="172" r="4" fill="#8C959F"/>
+    <text x="584" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#1F2328">Other</text>
+    <text x="744" y="176" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#57606A">3.5%</text>
+  </g>
+  <text x="372" y="222" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">Also used: JavaScript · CUDA · Lean 4 · Shell</text>
+
+  <!-- Right column: 16-week activity -->
+  <text x="800" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#57606A" letter-spacing="1.4">16-WEEK ACTIVITY</text>
+  <text x="1172" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">Peak 273 / wk</text>
+
+  <line x1="800" y1="68.0" x2="1172" y2="68.0" stroke="#EAEEF2" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="800" y1="123.0" x2="1172" y2="123.0" stroke="#EAEEF2" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="800" y1="178.0" x2="1172" y2="178.0" stroke="#E5E9EF" stroke-width="1"/>
+
+  <g id="activity-bars">
+    <rect x="800.00" y="175.50" width="17.16" height="2.5" rx="1.2" fill="#D8DEE4"/>
+    <rect x="823.66" y="173.00" width="17.16" height="5.00" rx="3" fill="#60A5FA"><title>2026-09-13: 4 contributions</title></rect>
+    <rect x="847.31" y="175.50" width="17.16" height="2.5" rx="1.2" fill="#D8DEE4"/>
+    <rect x="870.97" y="68.00" width="17.16" height="110.00" rx="3" fill="#C26D1F"><title>2026-09-27: 273 contributions</title></rect>
+    <rect x="894.62" y="92.18" width="17.16" height="85.82" rx="3" fill="#60A5FA"><title>2026-10-04: 213 contributions</title></rect>
+    <rect x="918.28" y="86.94" width="17.16" height="91.06" rx="3" fill="#60A5FA"><title>2026-10-11: 226 contributions</title></rect>
+    <rect x="941.94" y="148.99" width="17.16" height="29.01" rx="3" fill="#60A5FA"><title>2026-10-18: 72 contributions</title></rect>
+    <rect x="965.59" y="173.00" width="17.16" height="5.00" rx="3" fill="#60A5FA"><title>2026-10-25: 1 contributions</title></rect>
+    <rect x="989.25" y="173.00" width="17.16" height="5.00" rx="3" fill="#60A5FA"><title>2026-11-01: 7 contributions</title></rect>
+    <rect x="1012.91" y="173.00" width="17.16" height="5.00" rx="3" fill="#60A5FA"><title>2026-11-08: 10 contributions</title></rect>
+    <rect x="1036.56" y="173.00" width="17.16" height="5.00" rx="3" fill="#60A5FA"><title>2026-11-15: 10 contributions</title></rect>
+    <rect x="1060.22" y="165.51" width="17.16" height="12.49" rx="3" fill="#60A5FA"><title>2026-11-22: 31 contributions</title></rect>
+    <rect x="1083.88" y="135.29" width="17.16" height="42.71" rx="3" fill="#0969DA"><title>2026-11-29: 106 contributions</title></rect>
+    <rect x="1107.53" y="128.04" width="17.16" height="49.96" rx="3" fill="#0969DA"><title>2026-12-06: 124 contributions</title></rect>
+    <rect x="1131.19" y="152.62" width="17.16" height="25.38" rx="3" fill="#0969DA"><title>2026-12-13: 63 contributions</title></rect>
+    <rect x="1154.84" y="151.00" width="17.16" height="27.00" rx="3" fill="#0969DA"><title>2026-12-20: 67 contributions</title></rect>
+  </g>
+
+  <text x="800" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">Sep 2026</text>
+  <text x="986" y="198" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">1,207 in 16w</text>
+  <text x="1172" y="198" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">Dec 2026</text>
+
+  <text x="1172" y="222" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#6E7781">Updated 2026-12-25 UTC</text>
+</svg>
